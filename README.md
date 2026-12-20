@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner.png" alt="Lynda Speece — AI systems architecture, software development, and geosciences" width="100%">
+  <img src="https://github.com/Harlynton26/Harlynton26/blob/main/profile-banner.png?raw=true" alt="Lynda Speece" width="100%">
 </p>
 
 # Hey, I'm Lynda.
