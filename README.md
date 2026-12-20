@@ -1,5 +1,12 @@
+
 <p align="center">
   <img src="https://github.com/Harlynton26/Harlynton26/blob/main/profile-banner.png?raw=true" alt="Lynda Speece" width="100%">
+</p>
+
+<p align="center">
+  <a href="#projects"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/nav-projects%5B1%5D.png?raw=true" alt="Projects" width="31%"></a>
+  <a href="#how-i-build"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/nav-how-i-build%5B1%5D.png?raw=true" alt="How I build" width="31%"></a>
+  <a href="#currently-exploring"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/nav-exploring%5B1%5D.png?raw=true" alt="Currently exploring" width="31%"></a>
 </p>
 
 # Hey, I'm Lynda.
@@ -10,17 +17,34 @@ This is where I document my projects and explore new ideas.
 
 ## Projects
 
-**[Prithoria](https://prithoria.thalassovian.tech/)**
+<a href="https://prithoria.thalassovian.tech/"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/card-prithoria%5B1%5D.png?raw=true" alt="Prithoria" width="100%"></a>
 
 A geospatial platform for exploring Earth science and environmental data through interactive mapping, investigation, and analysis.
 
-**ATHENA — In development**
+<img src="https://github.com/Harlynton26/Harlynton26/blob/main/card-athena%5B1%5D.png?raw=true" alt="ATHENA — In development" width="100%">
 
 A personal intelligence system centered on local-first architecture, persistent memory, modular tools, and automation.
 
-**[Scientific AI Engineering Toolkit](https://github.com/Harlynton26/scientific-ai-engineering-toolkit)**
+<a href="https://github.com/Harlynton26/scientific-ai-engineering-toolkit"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/card-toolkit%5B1%5D.png?raw=true" alt="Scientific AI Engineering Toolkit" width="100%"></a>
 
 Practical examples of multi-agent development, software testing, and scientific computational validation.
+
+## How I build
+
+```mermaid
+flowchart TD
+    A["Define the problem"] --> B["Design the system & constraints"]
+    B --> C["AI-assisted implementation"]
+    C --> D["Review, test & verify"]
+    D --> E{"Evidence supports the change?"}
+    E -->|Yes| F["Document & ship"]
+    E -->|Not yet| B
+
+    classDef stage fill:#0B2638,stroke:#D6B37A,color:#F4E8D2;
+    classDef decision fill:#14374A,stroke:#D6B37A,color:#F4E8D2;
+    class A,B,C,D,F stage;
+    class E decision;
+```
 
 ## Currently exploring
 
@@ -28,3 +52,4 @@ Practical examples of multi-agent development, software testing, and scientific 
 - Retrieval-augmented generation (RAG).
 - AI systems architecture and verification.
 - Scientific computing and geospatial analysis.
+
