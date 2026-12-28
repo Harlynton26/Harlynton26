@@ -6,7 +6,7 @@
 <p align="center">
   <a href="#projects"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/nav-projects%5B1%5D.png?raw=true" alt="Projects" width="31%"></a>
   <a href="#how-i-build"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/nav-how-i-build%5B1%5D.png?raw=true" alt="How I build" width="31%"></a>
-  <a href="#research--development"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/nav-exploring%5B1%5D.png?raw=true" alt="Currently exploring" width="31%"></a>
+  <a href="#research--development"><img src="./nav-research.png" alt="Research and Development" width="31%"></a>
 </p>
 
 # Hey, I'm Lynda.
@@ -20,6 +20,10 @@ This is where I document my projects and explore new ideas.
 <a href="https://prithoria.thalassovian.tech/"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/card-prithoria%5B1%5D.png?raw=true" alt="Prithoria" width="100%"></a>
 
 A geospatial platform for exploring Earth science and environmental data through interactive mapping, investigation, and analysis.
+
+<a href="https://github.com/Harlynton26/thala-agent-harness"><img src="./card-thala.png" alt="THALA — View repository" width="100%"></a>
+
+An open-source AI agent harness for controlled execution, independent verification, evidence provenance, and reproducible evaluation.
 
 <img src="https://github.com/Harlynton26/Harlynton26/blob/main/card-athena%5B1%5D.png?raw=true" alt="ATHENA — In development" width="100%">
 
