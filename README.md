@@ -6,7 +6,7 @@
 <p align="center">
   <a href="#projects"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/nav-projects%5B1%5D.png?raw=true" alt="Projects" width="31%"></a>
   <a href="#how-i-build"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/nav-how-i-build%5B1%5D.png?raw=true" alt="How I build" width="31%"></a>
-  <a href="#currently-exploring"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/nav-exploring%5B1%5D.png?raw=true" alt="Currently exploring" width="31%"></a>
+  <a href="#research--development"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/nav-exploring%5B1%5D.png?raw=true" alt="Currently exploring" width="31%"></a>
 </p>
 
 # Hey, I'm Lynda.
@@ -31,25 +31,22 @@ Practical examples of multi-agent development, software testing, and scientific 
 
 ## How I build
 
-```mermaid
-flowchart TD
-    A["Define the problem"] --> B["Design the system & constraints"]
-    B --> C["AI-assisted implementation"]
-    C --> D["Review, test & verify"]
-    D --> E{"Evidence supports the change?"}
-    E -->|Yes| F["Document & ship"]
-    E -->|Not yet| B
+<p align="center">
+  <img src="https://github.com/Harlynton26/Harlynton26/blob/main/download.svg?raw=true" alt="How I build" width="100%">
+</p>
 
-    classDef stage fill:#0B2638,stroke:#D6B37A,color:#F4E8D2;
-    classDef decision fill:#14374A,stroke:#D6B37A,color:#F4E8D2;
-    class A,B,C,D,F stage;
-    class E decision;
-```
 
-## Currently exploring
+## Research & Development
 
-- Agent harnesses and multi-agent orchestration.
-- Retrieval-augmented generation (RAG).
-- AI systems architecture and verification.
-- Scientific computing and geospatial analysis.
+- **Agentic Systems & Orchestration** — Multi-agent architectures, execution control, independent verification, and evidence-based task acceptance.
+
+- **Retrieval-Augmented Generation (RAG)** — Knowledge retrieval architectures, contextual grounding, source attribution, and information reliability.
+
+- **AI Systems Architecture** — Modular intelligence systems, persistent memory, tool integration, and human-in-the-loop oversight.
+
+- **Scientific Computing & Mathematical Modeling** — Bayesian inference, probabilistic modeling, uncertainty quantification, and computational validation.
+
+- **Computational Earth Science** — Environmental data integration, spatial-temporal analysis, geospatial intelligence, and predictive modeling.
+
+- **AI Reliability & Evaluation** — Reproducible benchmarking, adversarial testing, evidence provenance, and false acceptance analysis.
 
