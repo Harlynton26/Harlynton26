@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="530" viewBox="0 0 960 530" font-family="DejaVu Sans, sans-serif" text-anchor="middle">
+  <title>How I build</title>
+
+  <defs>
+    <linearGradient id="sea" x2="100%" y2="100%">
+      <stop stop-color="#081622"></stop>
+      <stop offset="1" stop-color="#0D2A38"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="530" rx="16" fill="url(#sea)"></rect>
+
+  <g stroke="#D6B37A" fill="none">
+    <rect x="6" y="6" width="948" height="518" rx="12" opacity=".55"></rect>
+    <path d="M16 33V16H33M927 16H944V33M16 497V514H33M927 514H944V497" stroke-width="2"></path>
+    <path d="M480 80V112M480 168V200M480 256V288M480 344V371M480 433V462M691 404H838V142H695" stroke-width="2"></path>
+  </g>
+
+  <g fill="#E5C58D" font-size="18">
+    <text x="514" y="456">Yes</text>
+    <text x="777" y="391">Not yet</text>
+    <path d="M691 142l12 -7v14z"></path>
+    <path d="M480 114l-7 -11h14z"></path>
+    <path d="M480 202l-7 -11h14z"></path>
+    <path d="M480 290l-7 -11h14z"></path>
+    <path d="M480 373l-7 -11h14z"></path>
+    <path d="M480 462l-7 -11h14z"></path>
+  </g>
+
+  <g fill="#1B4155" stroke="#BFAA7F">
+    <rect x="269" y="28" width="422" height="52" rx="9"></rect>
+    <rect x="269" y="116" width="422" height="52" rx="9"></rect>
+    <rect x="269" y="204" width="422" height="52" rx="9"></rect>
+    <rect x="269" y="292" width="422" height="52" rx="9"></rect>
+    <rect x="269" y="464" width="422" height="52" rx="9"></rect>
+  </g>
+
+  <path d="M269 404L301 375H659L691 404L659 433H301Z" fill="#276064" stroke="#EFD097" stroke-width="2"></path>
+
+  <g fill="#FFF2DB" font-size="21">
+    <text x="480" y="61">Define the problem</text>
+    <text x="480" y="149">Design the system &amp; constraints</text>
+    <text x="480" y="237">AI-assisted implementation</text>
+    <text x="480" y="325">Review, test &amp; verify</text>
+    <text x="480" y="411">Evidence supports the change?</text>
+    <text x="480" y="497">Document &amp; ship</text>
+  </g>
+</svg>
