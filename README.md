@@ -29,9 +29,7 @@ An open-source AI agent harness for controlled execution, independent verificati
 
 A personal intelligence system centered on local-first architecture, persistent memory, modular tools, and automation.
 
-<a href="https://github.com/Harlynton26/scientific-ai-engineering-toolkit"><img src="https://github.com/Harlynton26/Harlynton26/blob/main/card-toolkit%5B1%5D.png?raw=true" alt="Scientific AI Engineering Toolkit" width="100%"></a>
 
-Practical examples of multi-agent development, software testing, and scientific computational validation.
 
 ## How I build
 
